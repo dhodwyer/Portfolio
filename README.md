@@ -24,7 +24,7 @@ I'm a third-year Electrical Engineering student at Brown University with an inte
 
 ---
 
-## 🎓 Education
+## Education
 
 **Bachelor of Science in Electrical Engineering**
 *Brown University, Expected Graduation: May 2028*
@@ -79,7 +79,7 @@ Designed and implemented a __.
 
 ---
 
-## 🔌 Work Experience
+## Work Experience
 
 ### Engineering Intern
 **
@@ -92,20 +92,20 @@ Designed and implemented a __.
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - **
 - **
 ---
 
-## 🏆 Achievements & Activities
+## Achievements & Activities
 
 - **
 - **
 
 ---
 
-## 📚 Publications & Patents
+## Publications & Patents
 
 - 
 
