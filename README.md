@@ -70,13 +70,13 @@ Designed and implemented a __.
 </div>
 
 ### Hardware Proficiencies
-- **Microcontroller Platforms**: Arduino, ESP32, STM32, PIC
-- **Development Boards**: 
+- **Microcontroller Platforms**: 
+- **Development Boards**: Arduino PICO, ESP32
 - **Communication Protocols**: 
 - **Sensors**: 
 
 ### Software Competencies
-
+- Python, C++, MATLAB, LaTeX
 ---
 
 ## Work Experience
@@ -117,13 +117,12 @@ Designed and implemented a __.
   <p>Email: dhodwyer@gmail.com</p>
   <p>Location: Gainesville, FL</p>
   
-  <img src="https://media.licdn.com/dms/image/v2/C5622AQFREr7Mxgq3Ew/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1656547101643?e=2147483647&v=beta&t=IvQkVqgy_WBIg8xHaROokHiBL_CJ8_emviNTMj59JT4" width="250" alt="Electrical Engineering Animation">
 </div>
 
 ---
 
 <footer>
 <div align="center">
-  <p>© 2025 John Smith | Last Updated: August 2026</p>
+  <p>© 2026 Declan O'Dwyer | Last Updated: August 2026</p>
 </div>
 </footer>
