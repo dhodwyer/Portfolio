@@ -51,7 +51,21 @@ Designed and implemented a __.
 - Developed firmware for ESP32 microcontroller to process and transmit power data
 - 
 
-[View Project Documentation]([https://github.com/dhodwyer/Power-Meter](https://github.com/dhodwyer/Power-Meter/tree/main#power-meter)) | [Demo Video]()
+[View Project Documentation]([https://github.com/dhodwyer/Power-Meter](https://github.com/dhodwyer/Power-Meter/tree/main#power-meter]) | [Demo Video]()
+
+### Flight Controller
+*Technologies: Arduino, ESP 32, MPU 6050*
+
+![Project Image]()
+
+Designed and implemented a __.
+
+**Key Accomplishments:**
+- Developed firmware for ESP32 microcontroller to process and transmit power data
+- 
+
+[View Project Documentation]() | [Demo Video]()
+
 
 ---
 
