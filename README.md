@@ -1,4 +1,4 @@
-# Declan O'Dwyer | Electrical Engineering Portfolio
+# Declan O'Dwyer | Portfolio
 
 ![Header Image]()
 
