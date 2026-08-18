@@ -51,7 +51,7 @@ Designed and implemented a __.
 - Developed firmware for ESP32 microcontroller to process and transmit power data
 - 
 
-[View Project Documentation](https://github.com/dhodwyer/Power-Meter) | [Demo Video]()
+[View Project Documentation]([https://github.com/dhodwyer/Power-Meter](https://github.com/dhodwyer/Power-Meter/tree/main#power-meter)) | [Demo Video]()
 
 ---
 
