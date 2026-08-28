@@ -27,7 +27,7 @@ I'm a third-year Electrical Engineering student at Brown University with an inte
 ## Technical Projects
 
 ### Bicycle Power Meter
-*Technologies: ESP 32, MPU 6050, BLE, C++, Load Cell AMP*
+*Technologies: ESP 32, MPU 6050, BLE, C++, KiCAD*
 
 ![Project Image]()
 
@@ -78,6 +78,21 @@ Designed and implemented a __.
 **Key Accomplishments:**
 - Developed firmware for ESP32 microcontroller to process and transmit power data
 - 
+
+[View Project Documentation]() | [Demo Video]()
+
+### Project Rose: Remote-Controller Plane (Collaborative)
+*Technologies: MATLAB, CAD, KiCAD*
+
+![Project Image]()
+
+As part of a three person team, I worked to design and create a 4 foot wingspan, remote-controlled plane. As lead of the avionics, my largest contribution was the on-board electronics, but I was heavily involved in the design, calculations, building, and testing of the aircraft. I worked on a MATLAB program that applied aeronautic principles and our design constraints to determine characteristics of plane such as aspect ratio, wing loading, and chord length; we then based our CAD and physical design off of these values. Similarly, I worked to create a CAD model of the plane that was then used consistently throughout the build process. I also contributed heavily to the building and testing process of the plane where as a group we were forced to constantly adapt our modeling and physical build to address problems that arose. My contribution to the electronics was two-fold: designing and implementing the basic flight systems of the ESC, motor, receiver, and servos, but also I worked on a side project of the flight stabilizer that I implemented in the final build (I included this as a separate project in this portfolio). 
+
+**Key Accomplishments:**
+- Worked on simulation and calculation in MATLAB
+- Worked with CAD and QCAD to guide build process
+- Worked as part of a team to build remote controlled airplane
+- Implemented onboard electronic systems for flight control
 
 [View Project Documentation]() | [Demo Video]()
 
