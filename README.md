@@ -6,7 +6,7 @@
   
 # Electrical Engineering Student
 
-*Specializing in Power Systems & Embedded Electronics*
+*Specializing in Embedded Electronics*
   
 [![LinkedIn]([https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/dhodwyer/))
 [![GitHub]([https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername](https://github.com/dhodwyer))
@@ -18,38 +18,27 @@
 
 ## About Me
 
-I'm a third-year Electrical Engineering student at Brown University with an interest in __.
+I'm a third-year Electrical Engineering student at Brown University with an interest in all things electronics.
 
 ![Profile Photo]()
-
----
-
-## Education
-
-**Bachelor of Science in Electrical Engineering**
-*Brown University, Expected Graduation: May 2028*
-- Key Coursework:
-  - Electric Circuit Analysis
-  - Digital Signal Processing
-  - Power Electronics
-  - Embedded Systems Design
-  - Control Systems
-  - Renewable Energy Systems
 
 ---
 
 ## Technical Projects
 
 ### Bicycle Power Meter
-*Technologies: Arduino, ESP 32, MPU 6050*
+*Technologies: ESP 32, MPU 6050, BLE, C++, Load Cell AMP*
 
 ![Project Image]()
 
-Designed and implemented a __.
+---
+
+Designed and implemented a crank-mounted power sensing module for instantaneous feedback. Using the formula for power in the context of circular motion: $P=\tau * \dot[theta}= r * F * \dot{theta} $ where r is the distance of sensing module from center, F is applied force, and $\dot{theta}$ is angular velocity or cadence. Force data was recorded using strain gauges in a Wheatstone bridge circuit topology. This analog data was passed through a load cell amplifier to strengthen the otherwise small fluctuations. Cadence data was recorded by an MPU 6050 gyroscoope and accelerometer. The device used an ESP32 microcontroller to transmit the data to a Garmin bicycle computer via BLE. A LiPo battery with a TP4056 charging module were used as the power system. 
 
 **Key Accomplishments:**
-- Developed firmware for ESP32 microcontroller to process and transmit power data
-- 
+- Developed firmware for ESP32 microcontroller to process and transmit power data.
+- Implemented Wheatstone bridge circuit topology and strain gauges to translate micro-deformations in the material to a force measurement.
+- Successfully integrated firmware in C++ that processed gyroscope and strain gauge data to create an instantaneous measurable.
 
 [View Project Documentation]([https://github.com/dhodwyer/Power-Meter](https://github.com/dhodwyer/Power-Meter/tree/main#power-meter]) | [Demo Video]()
 
@@ -66,7 +55,46 @@ Designed and implemented a __.
 
 [View Project Documentation]() | [Demo Video]()
 
+### Adjustable-Tint Glasses
+*Technologies: *
 
+![Project Image]()
+
+Designed and implemented a __.
+
+**Key Accomplishments:**
+- Developed firmware for ESP32 microcontroller to process and transmit power data
+- 
+
+[View Project Documentation]() | [Demo Video]()
+
+### Tennis Racquet Tracker
+*Technologies: ESP 32, MPU 6050, C++*
+
+![Project Image]()
+
+Designed and implemented a __.
+
+**Key Accomplishments:**
+- Developed firmware for ESP32 microcontroller to process and transmit power data
+- 
+
+[View Project Documentation]() | [Demo Video]()
+
+---
+
+## Education
+
+**Bachelor of Science in Electrical Engineering**
+*Brown University, Expected Graduation: May 2028*
+- Key Coursework:
+  - Electric Circuit Analysis
+  - Digital Signal Processing
+  - Power Electronics
+  - Embedded Systems Design
+  - Control Systems
+  - Renewable Energy Systems
+ 
 ---
 
 ##  Technical Skills
@@ -87,7 +115,7 @@ Designed and implemented a __.
 - **Microcontroller Platforms**: 
 - **Development Boards**: Arduino PICO, ESP32
 - **Communication Protocols**: 
-- **Sensors**: 
+- **Sensors**: MPU 6050
 
 ### Software Competencies
 - Python, C++, MATLAB, LaTeX
