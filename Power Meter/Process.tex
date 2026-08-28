@@ -1,0 +1,179 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[margin = 1in]{geometry}
+\usepackage{amsmath}
+\usepackage{url}
+\usepackage{hyperref}
+
+\title{ESP32-based Bicycle Power Meter}
+\author{Declan O'Dwyer}
+\date{Summer 2026}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\newpage  
+
+\section{Abstract}
+
+
+\section{Introduction}
+The following document is the documentation of my process, planning, and building of a bicycle power meter for my road bike. A high level of training demands and accurate recording of metrics that a rider can use to track progress, the best of these metrics being power output. Power, above other metrics such as speed or heart rate, serves as the best way for cyclists to gauge their effort and fitness relative to previous rides or others, regardless of differences in the road conditions. As an avid cyclist, I wanted to improve my riding ability but was not eager to spend an arm and a leg for a high-cost power meter. Therefore, I aim to create an open source documentation of a budget, hobbyist-friendly power meter. 
+
+\section{Physical Background}
+\subsection{Units of Power}
+The aim of this device is to collect reliable data on the power output of a rider through the drive train of a bicycle. Therefore, we need to consider what the unit of power describes. At a high level, power is defined as the change in work per the change in time. Work is defined as the force by the displacement, essentially quantifying the energy required to displace an object with a force. These physical quantities can be written within the mathematical formalism.
+\subsection{Math}
+We begin with the definition of work 
+\begin{equation}
+    W=\int_a^b F(x) dx 
+\end{equation}
+The system studied is the familiar circular motion; thus, it is justified to convert to polar coordinates using the result of the Jacobian. Hence,
+\begin{equation}
+    W=\int_a^b F(\theta) rd\theta 
+\end{equation}
+Recalling that $\tau =r\cdot F_t$ (in particular the tangent component of the applied force), we have the infinitesimal 
+\begin{equation}
+    dW=\tau d\theta
+\end{equation}
+It follows that 
+\begin{equation}
+    \frac{dW}{dt}=\tau \frac{d\theta}{dt}=\tau \Dot{\theta}=r\omega F
+\end{equation}
+Power is defined as the instantaneous change in Work; thus, we can define power in the following manner
+\begin{equation}
+    P(t)=r\cdot F(t) \Dot{\theta}(t)
+\end{equation}
+
+
+Strain is defined as the change in length divided by the original length of the specimen. 
+\begin{equation}
+    \varepsilon = \frac{\Delta L}{L_0} = \frac{L-L_0}{L_0}
+\end{equation}
+Extrapolating to the case of the electrical strain gauge, strain is measured through a change in resistance and the gauge factor. This is a result of the properties of a materials resistance.
+\begin{equation}
+R = \rho \frac{L}{A}
+\end{equation}
+where $\rho$ is the resistivity, an empirical property of the conductive material. 
+\[
+\frac{\Delta R}{R} = G \varepsilon
+\]
+\[
+G = 1 + 2\nu + \frac{1}{\rho}\frac{d\rho}{d\varepsilon}
+\]
+Stress:
+\[
+\sigma = \frac{F}{A}
+\]
+Hooke's law and the Young's Modulus relation:
+\[
+\sigma = E \varepsilon
+\]
+\[
+\frac{F}{A} = E \varepsilon
+\]
+\[
+F = E A \varepsilon
+\]
+\[
+F = E A \left(\frac{1}{G}\frac{\Delta R}{R}\right)
+\]
+
+\section{Methods}
+
+\subsection{Circuit Design and Rational}
+The device needs to collect two pieces of usable data: the applied force and the cadence. 
+
+\begin{itemize}
+    \item ESP-32 Dev Board 
+    \item Load Cell Amplifier
+    \item Resistance Strain Gauges
+    \item Acceleromter (***gyroscope integration, IMU, allows for smoothing out the noise***)
+    \item LiPo battery 
+    \item TP4056 Charging module (allows for batter charging)
+    \item Perf Board (allows for connections and soldering)
+\end{itemize}
+
+
+\subsection{Build}
+
+\subsubsection{Prototyping on the Breadboard}
+
+\subsubsection{Soldering}
+\url{https://www.youtube.com/watch?v=rK38rpUy568}
+
+\subsubsection{Housing}
+CAD Prototyping and 3D printer
+
+\subsection{Firmware}
+
+\section{References}
+%\begin{thebibliography}{9}
+%    \bibitem{einstein1905} ...
+%    \bibitem{jackson1999} ...
+%\end{thebibliography}
+
+\newpage
+\section{Appendix}
+\subsection{Appendix A: Budget}
+    \begin{center}
+        \begin{tabular}{|c|c|}
+            \hline
+            \textbf{Item} &  \textbf{Cost} \\
+            \hline
+             a & a 
+        \end{tabular}
+    \end{center}
+
+    \begin{itemize}
+    \item HiLetgo 3pcs TP4056 Type-c USB 5V 1A 18650 Lithium Battery Charger Module Charging Board with Dual Protection Functions 
+    \item ESP-WROOM-32 ESP32 ESP-32S Development Board 2.4GHz Dual-Mode WiFi + Bluetooth Dual Cores Microcontroller Processor Integrated with Antenna RF AMP Filter AP STA Compatible with Arduino IDE (3PCS) 
+    \begin{itemize}
+        \item Does not have capability to charge LiPo battery and thus need to implement a TP4056 to allow for recharging. Possibly a not necessary step but helpful for simplicity as long as it does not add too much to design. Can always choose another ESP board.
+    \end{itemize}
+    \item SparkFun Load Cell Amplifier - HX711 Small Breakout Board Read Load Cells to Measure Weight Four-Wire Wheatstone Bridge Configuration Connect to sensors Build Scale Process Control Presence Detection 
+    \item DAOKI 10Pcs BF350-3AA BF350 350 ohm High-Precision Pressure Resistance Strain Gauge 
+    \item Stemedu 5PCS GY-521 6 DOF mpu6050 Accelerometer Sensor Module MPU-6050 3 Axis Gyroscope 3 Axis Acceleration 16 Bit IIC I2C Breakout Board for Arduino 
+    \item Liter energy battery 3.7V Lipo Battery 500mAh Rechargeable Lithium ion Polymer Battery 702035 with JST Connector
+    \item Perf Board \url{https://www.westfloridacomponents.com/PerfBoards.html}, \url{https://www.mcmaster.com/products/perfboards/}
+\end{itemize}
+\subsection{Appendix B: LTspice Simulation}
+
+\subsection{Appendix C: Housing CAD Model}
+
+\subsection{Appendix D: 3D Printer Plans}
+
+\subsection{Appendix : }
+    \begin{itemize}
+    \item \url{https://bikestreak.com/how-do-bike-power-meters-work/}
+    \item \url{https://imateapot.dev/homemade-power-meter/}
+    \item Strain Gauge
+    \begin{itemize}
+        \item How to apply a strain gauge: \url{https://www.youtube.com/watch?v=KnmsqkmQjR8}
+        \item Options: \url{https://duckduckgo.com/?q=strain+gauge+using+eectrical+engineering&ia=shopping&iax=shopping}
+        \item Possible strain gauge: \url{https://www.amazon.com/High-Precision-Resistance-Soldering-Pressure-BX120-5AA/dp/B0D2BJJHBB?source=ps-sl-shoppingads-lpcontext&ref_=bing_fplfs&th=1}
+    \end{itemize}
+    \item \url{https://www.espboards.dev/blog/esp32-alternatives/}
+    \item \url{https://bikestreak.com/how-do-bike-power-meters-work/}
+    \item Gyroscopic sensor
+    \begin{itemize}
+        \item \url{https://www.newark.com/tdk-invensense/iam-20380/mems-gyroscope-digital-lga-16/dp/64AH1258?cjdata=MXxOfDB8WXww&CMP=AFF-CJ-100876641-Evergreen+Link+for+Newark&source=CJ&cjevent=aab21ec12ddf11f1805801290a82b820&loyaltysignal=0}
+    \end{itemize}
+    \item Accelerometer
+    \begin{itemize}
+        \item \url{https://www.learningaboutelectronics.com/Articles/Accelerometer-circuit.php}
+        \item In actuality, an accelerometer is not needed for this case as it measures linear acceleration and it is thus not helpful to the collection of data as all the necessary daat is found from the gyroscopic sensor. 
+    \end{itemize}
+    \item Useful generalized
+    \begin{itemize}
+        \item PCBcupid (KiCAD demo): \url{https://learn.pcbcupid.com/pcb-design/kicad-tutorial/kicad-electrical-rule-checker}
+        \item Engineering mindset \url{https://theengineeringmindset.com/electrical-calculators/}
+        \item TickerCAD: \url{https://www.tinkercad.com/dashboard/tutorials}
+        \item Arduino Documentation: \url{https://docs.arduino.cc/?_gl=1*5z561n*_up*MQ..*_ga*MjA1MzkxNjczOC4xNzc0MDQxODk5*_ga_NEXN8H46L5*czE3NzQwNTUxOTAkbzIkZzEkdDE3NzQwNTUzMzckajYwJGwwJGgxNDU2OTg1NDcy}
+        \item \url{https://impact.colorado.edu/Kempf%20Teaching%20Portfolio/PHYS3330_2020/LTspice_starting_on_mac.pdf}
+    \end{itemize}
+\end{itemize}
+
+\end{document}
