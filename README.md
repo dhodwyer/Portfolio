@@ -38,7 +38,7 @@ Designed and implemented a crank-mounted power sensing module for instantaneous 
 - Implemented Wheatstone bridge circuit topology and strain gauges to translate micro-deformations in the material to a force measurement.
 - Successfully integrated firmware in C++ that processed gyroscope and strain gauge data to create an instantaneous measurable.
 
-[View Project Documentation]([https://github.com/dhodwyer/Power-Meter](https://github.com/dhodwyer/Power-Meter/tree/main#power-meter]) | [Demo Video]()
+[View Project Documentation]([https://github.com/dhodwyer/Power-Meter]) | [Folder in Portfolio]([https://github.com/dhodwyer/Power-Meter/tree/main#power-meter])
 
 ### Flight Controller
 *Technologies: Arduino, ESP 32, MPU 6050*
