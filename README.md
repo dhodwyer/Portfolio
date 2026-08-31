@@ -133,7 +133,7 @@ As part of a three person team, I worked to design and create a 4 foot wingspan,
 ### Software Competencies
 - Python, C++, MATLAB, LaTeX
 ---
-
+<!--
 ## Work Experience
 
 ### Engineering Intern
@@ -147,20 +147,23 @@ As part of a three person team, I worked to design and create a 4 foot wingspan,
 
 ---
 
+-->
+<!--
 ## Certifications
 
 - **
 - **
 ---
-
-## Achievements & Activities
+-->
+<!-- ## Achievements & Activities
 
 - **
 - **
 
 ---
+-->
 
-<-- ## Publications & Patents
+<!-- ## Publications & Patents
 
 - 
 
