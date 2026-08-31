@@ -160,11 +160,12 @@ As part of a three person team, I worked to design and create a 4 foot wingspan,
 
 ---
 
-## Publications & Patents
+<-- ## Publications & Patents
 
 - 
 
 ---
+--> 
 
 <div align="center">
   <h2>Contact Information</h2>
