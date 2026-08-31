@@ -109,8 +109,10 @@ As part of a three person team, I worked to design and create a 4 foot wingspan,
   - Renewable Energy Systems
  
 ---
+### Software Competencies
+- MATLAB, Python, Verilog, LTspice, KiCAD, Arduino, LaTeX, Solid Works, C++
 
-##  Technical Skills
+###  Technical Skills
 
 <div align="center">
 
@@ -126,12 +128,10 @@ As part of a three person team, I worked to design and create a 4 foot wingspan,
 
 ### Hardware Proficiencies
 - **Microcontroller Platforms**: 
-- **Development Boards**: Arduino PICO, ESP32
+- **Development Boards**: Arduino PICO, ESP32 Dev Board
 - **Communication Protocols**: 
 - **Sensors**: MPU 6050
 
-### Software Competencies
-- Python, C++, MATLAB, LaTeX
 ---
 <!--
 ## Work Experience
