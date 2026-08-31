@@ -102,6 +102,7 @@ As part of a three person team, I worked to design and create a 4 foot wingspan,
 *Brown University, Expected Graduation: May 2028*
 Key Coursework:
   - Electric Circuit Analysis, Digital Signal Processing, Power Electronics, Embedded Systems Design, Control Systems, Renewable Energy Systems 
+
 **International Baccalaureate Diploma**
 *Eastside High School, Graduated 2024*
 <!--- -->
