@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm a third-year Electrical Engineering student at Brown University with an interest in all things electronics.
+I'm a third-year Electrical Engineering student at Brown University with an interest in radio frequency engineering, information theory, and computer systems
 
 ![Profile Photo]()
 
